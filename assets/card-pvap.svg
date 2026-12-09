@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="PVAP">
+<defs>
+  <linearGradient id="gpvap" x1="0" y1="0" x2="580" y2="250" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".06"/><stop offset=".5" stop-color="#8b93ff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 290.0 125.0;360 290.0 125.0" dur="8s" begin="-0.0s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="spvap" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".035"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="rpvap" cx="1" cy="0" r="1"><stop offset="0" stop-color="#8b93ff" stop-opacity=".07"/><stop offset="1" stop-color="#8b93ff" stop-opacity="0"/></radialGradient>
+  <clipPath id="kpvap"><rect x="2" y="2" width="576" height="246" rx="20"/></clipPath>
+</defs>
+<style>
+  .k{font:600 13px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;letter-spacing:1.4px;fill:#71717a}
+  .h{font:700 26px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#fafafa;letter-spacing:-.4px}
+  .d{font:400 16.5px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#a1a1aa}
+  .chip{fill:#ffffff;fill-opacity:.05;stroke:#ffffff;stroke-opacity:.1}
+  .ct{font:500 12.5px 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;fill:#a1a1aa}
+  .st{font:600 12px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#d4d4d8;letter-spacing:.6px}
+  .shine{animation:shine 7s ease-in-out infinite;animation-delay:0.0s}
+  @keyframes shine{0%{transform:translateX(-700px) skewX(-20deg)}45%,100%{transform:translateX(900px) skewX(-20deg)}}
+  .live{animation:beat 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes beat{0%,100%{opacity:1}50%{opacity:.3}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="578" height="248" rx="21" fill="url(#gpvap)"/>
+<g clip-path="url(#kpvap)">
+  <rect width="580" height="250" fill="#0c0c0f"/>
+  <rect width="580" height="250" fill="url(#rpvap)"/>
+  <rect class="shine" x="0" y="-50" width="220" height="350" fill="url(#spvap)"/>
+</g>
+<text x="32" y="52" class="k">PERSIAN VOICE AI PLATFORM</text>
+<text x="32" y="90" class="h">PVAP</text>
+<rect x="479.8" y="34" width="68.2" height="26" rx="13" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+<circle cx="493.8" cy="47" r="3.5" fill="#8b93ff" class="live"/>
+<text x="503.8" y="51.5" class="st">MVP</text>
+<path d="M532 84 l12 0 m-5 -5 l5 5 l-5 5" stroke="#52525b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="132" class="d">Real-time Persian voice agent that answers phone calls:</text><text x="32" y="156" class="d">SIP/RTP in, streaming speech pipeline, barge-in,</text><text x="32" y="180" class="d">Whisper to hear and a neural Persian voice to speak.</text>
+<rect x="32" y="200" width="70" height="28" rx="14" class="chip"/><text x="67" y="219" text-anchor="middle" class="ct">Python</text><rect x="109.6" y="200" width="92" height="28" rx="14" class="chip"/><text x="156" y="219" text-anchor="middle" class="ct">SIP / RTP</text><rect x="210.0" y="200" width="77" height="28" rx="14" class="chip"/><text x="249" y="219" text-anchor="middle" class="ct">Whisper</text><rect x="295.2" y="200" width="92" height="28" rx="14" class="chip"/><text x="341" y="219" text-anchor="middle" class="ct">Streaming</text>
+</svg>

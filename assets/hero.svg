@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Alireza Taheri — AI Engineer">
+<defs>
+  <clipPath id="card"><rect width="1200" height="420" rx="26"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#09090b"/><stop offset="1" stop-color="#111114"/>
+  </linearGradient>
+  <linearGradient id="name" x1="60" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+    <stop offset="0" stop-color="#fafafa"/>
+    <stop offset=".45" stop-color="#fafafa"/>
+    <stop offset=".6" stop-color="#a1a1aa"/>
+    <stop offset=".75" stop-color="#fafafa"/>
+    <stop offset="1" stop-color="#fafafa"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-600 0;600 0;-600 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+  </pattern>
+  <radialGradient id="fade" cx=".5" cy=".5" r=".7">
+    <stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="gridmask"><rect width="1200" height="420" fill="url(#fade)"/></mask>
+</defs>
+<style>
+  .blob{animation:drift 16s ease-in-out infinite alternate}
+  .b2{animation-duration:20s;animation-delay:-6s}
+  .b3{animation-duration:24s;animation-delay:-12s}
+  @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-30px) scale(1.15)}100%{transform:translate(-50px,35px) scale(.95)}}
+  .edge{stroke:#ffffff;stroke-opacity:.07;stroke-width:1.2;fill:none}
+  .pulse{stroke:#8b93ff;stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:22 400;stroke-dashoffset:414;animation:flow 4s linear infinite;filter:drop-shadow(0 0 4px #8b93ff)}
+  @keyframes flow{to{stroke-dashoffset:0}}
+  .node{fill:#0c0c0f;stroke:#a1a1aa;stroke-width:2}
+  .halo{fill:#8b93ff;opacity:0;animation:halo 3s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes halo{0%{opacity:.45;transform:scale(.5)}100%{opacity:0;transform:scale(1.9)}}
+  .pill{fill:#ffffff;fill-opacity:.06;stroke:#ffffff;stroke-opacity:.12}
+  .pilltxt{font:600 15px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#d4d4d8;letter-spacing:.3px}
+  .dot{fill:#8b93ff;animation:beat 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes beat{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
+  .name{font:800 76px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;letter-spacing:-2px;fill:url(#name)}
+  .sub{font:500 24px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#d4d4d8}
+  .muted{fill:#52525b}
+  .lead{font:500 20px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#71717a}
+  .role{font:600 20px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#fafafa;opacity:0;animation:role 12s infinite}
+  @keyframes role{0%{opacity:0;transform:translateY(10px)}4%,21.0%{opacity:1;transform:translateY(0)}25.0%,100%{opacity:0;transform:translateY(-10px)}}
+  .bar{fill:#8b93ff;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .in{animation:in 1s cubic-bezier(.2,.8,.2,1) both}
+  .d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+  @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".55">
+    <circle class="blob" cx="950" cy="210" r="200" fill="#8b93ff" opacity=".35"/>
+  </g>
+  <rect width="1200" height="420" fill="url(#grid)" mask="url(#gridmask)"/>
+  <g><path d="M790,110 L900,70" class="edge"/><path d="M790,110 L900,160" class="edge"/><path d="M790,110 L900,250" class="edge"/><path d="M790,110 L900,340" class="edge"/><path d="M790,210 L900,70" class="edge"/><path d="M790,210 L900,160" class="edge"/><path d="M790,210 L900,250" class="edge"/><path d="M790,210 L900,340" class="edge"/><path d="M790,310 L900,70" class="edge"/><path d="M790,310 L900,160" class="edge"/><path d="M790,310 L900,250" class="edge"/><path d="M790,310 L900,340" class="edge"/><path d="M900,70 L1010,110" class="edge"/><path d="M900,70 L1010,210" class="edge"/><path d="M900,70 L1010,310" class="edge"/><path d="M900,160 L1010,110" class="edge"/><path d="M900,160 L1010,210" class="edge"/><path d="M900,160 L1010,310" class="edge"/><path d="M900,250 L1010,110" class="edge"/><path d="M900,250 L1010,210" class="edge"/><path d="M900,250 L1010,310" class="edge"/><path d="M900,340 L1010,110" class="edge"/><path d="M900,340 L1010,210" class="edge"/><path d="M900,340 L1010,310" class="edge"/><path d="M1010,110 L1110,210" class="edge"/><path d="M1010,210 L1110,210" class="edge"/><path d="M1010,310 L1110,210" class="edge"/><path d="M790,110 L900,70" class="pulse" style="animation-delay:0.00s"/><path d="M790,110 L900,340" class="pulse" style="animation-delay:1.11s"/><path d="M790,210 L900,250" class="pulse" style="animation-delay:2.22s"/><path d="M790,310 L900,160" class="pulse" style="animation-delay:3.33s"/><path d="M900,70 L1010,110" class="pulse" style="animation-delay:0.44s"/><path d="M900,160 L1010,110" class="pulse" style="animation-delay:1.55s"/><path d="M900,250 L1010,110" class="pulse" style="animation-delay:2.66s"/><path d="M900,340 L1010,110" class="pulse" style="animation-delay:3.77s"/><path d="M1010,110 L1110,210" class="pulse" style="animation-delay:0.88s"/><circle cx="790" cy="110" r="13" class="halo" style="animation-delay:0.00s"/><circle cx="790" cy="110" r="6.5" class="node"/><circle cx="790" cy="210" r="13" class="halo" style="animation-delay:0.31s"/><circle cx="790" cy="210" r="6.5" class="node"/><circle cx="790" cy="310" r="13" class="halo" style="animation-delay:0.62s"/><circle cx="790" cy="310" r="6.5" class="node"/><circle cx="900" cy="70" r="13" class="halo" style="animation-delay:0.93s"/><circle cx="900" cy="70" r="6.5" class="node"/><circle cx="900" cy="160" r="13" class="halo" style="animation-delay:1.24s"/><circle cx="900" cy="160" r="6.5" class="node"/><circle cx="900" cy="250" r="13" class="halo" style="animation-delay:1.55s"/><circle cx="900" cy="250" r="6.5" class="node"/><circle cx="900" cy="340" r="13" class="halo" style="animation-delay:1.86s"/><circle cx="900" cy="340" r="6.5" class="node"/><circle cx="1010" cy="110" r="13" class="halo" style="animation-delay:2.17s"/><circle cx="1010" cy="110" r="6.5" class="node"/><circle cx="1010" cy="210" r="13" class="halo" style="animation-delay:2.48s"/><circle cx="1010" cy="210" r="6.5" class="node"/><circle cx="1010" cy="310" r="13" class="halo" style="animation-delay:2.79s"/><circle cx="1010" cy="310" r="6.5" class="node"/><circle cx="1110" cy="210" r="13" class="halo" style="animation-delay:0.10s"/><circle cx="1110" cy="210" r="6.5" class="node"/></g>
+
+  <g class="in">
+    <rect x="72" y="58" width="300" height="34" rx="17" class="pill"/>
+    <circle cx="94" cy="75" r="5" class="dot"/>
+    <text x="110" y="80.5" class="pilltxt">Open to AI roles &amp; research</text>
+  </g>
+  <text x="68" y="172" class="name in d1">Alireza Taheri</text>
+  <rect x="72" y="192" width="120" height="4" rx="2" class="bar" style="transform-origin:72px 194px"/>
+  <text x="72" y="236" class="sub in d2">AI Engineer <tspan class="muted">·</tspan> M.Sc. Artificial Intelligence <tspan class="muted">·</tspan> Psychology B.Sc.</text>
+  <g class="in d3">
+    <text x="72" y="272" class="lead">Currently building</text>
+    <text x="72" y="300" class="role" style="animation-delay:0s">Persian voice agents that answer real phone calls</text><text x="72" y="300" class="role" style="animation-delay:3s">industrial AI copilots for heavy industry</text><text x="72" y="300" class="role" style="animation-delay:6s">emotion-aware systems that read people, not just data</text><text x="72" y="300" class="role" style="animation-delay:9s">robots you can talk to in plain language</text>
+  </g>
+  <text x="72" y="362" style="font:500 15px 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;fill:#52525b">// psychology × machine learning — systems that respond to real people</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="419" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>
